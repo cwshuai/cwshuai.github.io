@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TinyTools Studio — Fast, Private Browser Tools for Solo Creators</title>
-  <meta name="description" content="Zero-signup, 100% browser-side micro tools for X creators, freelancers, and indie makers. Pay once ($9 lifetime) only if you want Pro." />
-  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Zero-signup, 100% browser-side micro tools for X creators, freelancers, and indie makers. Multi-language (EN/ZH/JA/ES). Pay once ($9 lifetime) only if you want Pro." />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <header class="nav">
@@ -13,24 +13,32 @@
       <div class="logo-mark">T</div>
       <span class="brand-name">TinyTools Studio</span>
     </div>
-    <a class="nav-cta" href="https://x.com/orangemsk" target="_blank" rel="noopener">Follow @orangemsk on X →</a>
+    <div class="nav-right">
+      <select id="langSelect" class="lang-select" aria-label="Language">
+        <option value="en">EN</option>
+        <option value="zh">中文</option>
+        <option value="ja">日本語</option>
+        <option value="es">ES</option>
+      </select>
+      <a class="nav-cta" href="https://x.com/orangemsk" target="_blank" rel="noopener" data-i18n="navCta">Follow @orangemsk on X →</a>
+    </div>
   </header>
 
   <main class="container">
     <a class="seasonal-banner" href="https://cwshuai.github.io/holidaycard-studio/" target="_blank" rel="noopener">
-      <span class="banner-badge">HOLIDAY &amp; 2027 DROP</span>
-      <span class="banner-text">Create Christmas client cards &amp; 2026 Year-in-Review graphics in 10s → <strong>HolidayCard Studio</strong></span>
+      <span class="banner-badge" data-i18n="bannerBadge">HOLIDAY &amp; 2027 DROP</span>
+      <span class="banner-text" data-i18n-html="bannerText">Create Christmas client cards &amp; 2026 Year-in-Review graphics in 10s → <strong>HolidayCard Studio</strong></span>
     </a>
 
     <section class="hero">
-      <div class="hero-pill">100% BROWSER-SIDE · ZERO SIGNUP · NO SUBSCRIPTIONS</div>
-      <h1>Tiny, fast browser tools for solo creators.</h1>
-      <p class="hero-sub">
+      <div class="hero-pill" data-i18n="heroPill">100% BROWSER-SIDE · ZERO SIGNUP · NO SUBSCRIPTIONS</div>
+      <h1 data-i18n="heroTitle">Tiny, fast browser tools for solo creators.</h1>
+      <p class="hero-sub" data-i18n="heroSub">
         Built to eliminate daily creator busywork with zero bloat, zero cloud lock-in, and complete privacy. Your data never leaves your device.
       </p>
       <div class="hero-actions">
-        <a class="btn-primary" href="#tools">Explore 4 Free Tools</a>
-        <a class="btn-ghost" href="https://x.com/orangemsk" target="_blank" rel="noopener">Follow @orangemsk on X</a>
+        <a class="btn-primary" href="#tools" data-i18n="heroBtnTools">Explore 4 Free Tools</a>
+        <a class="btn-ghost" href="https://x.com/orangemsk" target="_blank" rel="noopener" data-i18n="heroBtnX">Follow @orangemsk on X</a>
       </div>
     </section>
 
@@ -38,28 +46,28 @@
       <article class="tool-card featured holiday-card">
         <div class="card-top">
           <div class="tool-icon icon-hc">H</div>
-          <span class="status-tag tag-holiday">CHRISTMAS &amp; 2027</span>
+          <span class="status-tag tag-holiday" data-i18n="tagHoliday">CHRISTMAS &amp; 2027</span>
         </div>
         <h2>HolidayCard Studio</h2>
-        <p>Create crisp Christmas client thank-you cards, 2026 Year-in-Review stat recaps, and Happy 2027 graphics in 10 seconds. Print-ready PDF &amp; 4K PNG.</p>
-        <div class="card-meta">9 Festive Themes · 2026 Recap Stats · 4K Print</div>
+        <p data-i18n="hcDesc">Create crisp Christmas client thank-you cards, 2026 Year-in-Review stat recaps, and Happy 2027 graphics in 10 seconds. Multi-language (EN/中文/日本語/ES).</p>
+        <div class="card-meta" data-i18n="hcMeta">9 Festive Themes · EN/中文/日本語/ES · 4K Print</div>
         <div class="card-actions">
-          <a class="btn-card-primary" href="https://cwshuai.github.io/holidaycard-studio/" target="_blank" rel="noopener">Open Free Tool</a>
-          <a class="btn-card-pro" href="https://wshuai4.gumroad.com/l/holidaycard-pro" target="_blank" rel="noopener">Pro $9</a>
+          <a class="btn-card-primary" href="https://cwshuai.github.io/holidaycard-studio/" target="_blank" rel="noopener" data-i18n="openFree">Open Free Tool</a>
+          <a class="btn-card-pro" href="https://wshuai4.gumroad.com/l/holidaycard-pro" target="_blank" rel="noopener" data-i18n="proBtn">Pro $9</a>
         </div>
       </article>
 
       <article class="tool-card">
         <div class="card-top">
           <div class="tool-icon icon-snap">S</div>
-          <span class="status-tag">POPULAR</span>
+          <span class="status-tag" data-i18n="tagPopular">POPULAR</span>
         </div>
         <h2>SnapCard Studio</h2>
-        <p>Turn notes, takeaways, and threads into crisp 2x Retina visual cards for X and LinkedIn in one click. Zero Figma needed.</p>
-        <div class="card-meta">16:9 / 1:1 / 4:5 · 8 Studio Themes</div>
+        <p data-i18n="snapDesc">Turn notes, takeaways, and threads into crisp 2x Retina visual cards for X and LinkedIn in one click. Zero Figma needed.</p>
+        <div class="card-meta" data-i18n="snapMeta">16:9 / 1:1 / 4:5 · 8 Studio Themes</div>
         <div class="card-actions">
-          <a class="btn-card-primary" href="https://cwshuai.github.io/snapcard-studio/" target="_blank" rel="noopener">Open Free Tool</a>
-          <a class="btn-card-pro" href="https://wshuai4.gumroad.com/l/snapcard-pro" target="_blank" rel="noopener">Pro $9</a>
+          <a class="btn-card-primary" href="https://cwshuai.github.io/snapcard-studio/" target="_blank" rel="noopener" data-i18n="openFree">Open Free Tool</a>
+          <a class="btn-card-pro" href="https://wshuai4.gumroad.com/l/snapcard-pro" target="_blank" rel="noopener" data-i18n="proBtn">Pro $9</a>
         </div>
       </article>
 
@@ -69,47 +77,49 @@
           <span class="status-tag">v1.1</span>
         </div>
         <h2>QuickInvoice Studio</h2>
-        <p>Create clean, multi-currency freelance PDF invoices in 30 seconds with local auto-save, tax, discount, and smart +7d due dates.</p>
-        <div class="card-meta">USD / EUR / GBP / CNY · Local Auto-Save</div>
+        <p data-i18n="invDesc">Create clean, multi-currency freelance PDF invoices in 30 seconds with local auto-save, tax, discount, and smart +7d due dates.</p>
+        <div class="card-meta" data-i18n="invMeta">USD / EUR / GBP / CNY · Local Auto-Save</div>
         <div class="card-actions">
-          <a class="btn-card-primary" href="https://cwshuai.github.io/quickinvoice-studio/" target="_blank" rel="noopener">Open Free Tool</a>
-          <a class="btn-card-pro" href="https://wshuai4.gumroad.com/l/quickinvoice-pro" target="_blank" rel="noopener">Pro $9</a>
+          <a class="btn-card-primary" href="https://cwshuai.github.io/quickinvoice-studio/" target="_blank" rel="noopener" data-i18n="openFree">Open Free Tool</a>
+          <a class="btn-card-pro" href="https://wshuai4.gumroad.com/l/quickinvoice-pro" target="_blank" rel="noopener" data-i18n="proBtn">Pro $9</a>
         </div>
       </article>
 
       <article class="tool-card">
         <div class="card-top">
           <div class="tool-icon icon-ts">T</div>
-          <span class="status-tag tag-new">NEW</span>
+          <span class="status-tag tag-new" data-i18n="tagNew">NEW</span>
         </div>
         <h2>ThreadSplit Studio</h2>
-        <p>Split long drafts into X threads with exact CJK + English 280 weighted character counting, URL 23-char math, and copy checklists.</p>
-        <div class="card-meta">EN + 中文 Exact Count · Markdown &amp; PNG</div>
+        <p data-i18n="tsDesc">Split long drafts into X threads with exact CJK + English 280 weighted character counting, URL 23-char math, and copy checklists.</p>
+        <div class="card-meta" data-i18n="tsMeta">EN + 中文 Exact Count · Markdown &amp; PNG</div>
         <div class="card-actions">
-          <a class="btn-card-primary" href="https://cwshuai.github.io/threadsplit-studio/" target="_blank" rel="noopener">Open Free Tool</a>
-          <a class="btn-card-pro" href="https://wshuai4.gumroad.com/l/threadsplit-pro" target="_blank" rel="noopener">Pro $9</a>
+          <a class="btn-card-primary" href="https://cwshuai.github.io/threadsplit-studio/" target="_blank" rel="noopener" data-i18n="openFree">Open Free Tool</a>
+          <a class="btn-card-pro" href="https://wshuai4.gumroad.com/l/threadsplit-pro" target="_blank" rel="noopener" data-i18n="proBtn">Pro $9</a>
         </div>
       </article>
     </section>
 
     <section class="pillars">
       <div class="pillar">
-        <div class="pillar-title">100% Private (Runs Locally)</div>
-        <p>Pure HTML, CSS, and JS running inside your own browser. No databases, no tracking pixels, no uploads.</p>
+        <div class="pillar-title" data-i18n="p1Title">100% Private (Runs Locally)</div>
+        <p data-i18n="p1Desc">Pure HTML, CSS, and JS running inside your own browser. No databases, no tracking pixels, no uploads.</p>
       </div>
       <div class="pillar">
-        <div class="pillar-title">Zero Subscriptions ($9 Once)</div>
-        <p>Every tool works free forever. Upgrade any tool once for $9 lifetime via Gumroad to remove watermarks &amp; unlock Pro perks.</p>
+        <div class="pillar-title" data-i18n="p2Title">Zero Subscriptions ($9 Once)</div>
+        <p data-i18n="p2Desc">Every tool works free forever. Upgrade any tool once for $9 lifetime via Gumroad to remove watermarks &amp; unlock Pro perks.</p>
       </div>
       <div class="pillar">
-        <div class="pillar-title">Instant Load, Zero Login</div>
-        <p>Open the link and ship in seconds. No accounts, no onboarding funnels, no email verification walls.</p>
+        <div class="pillar-title" data-i18n="p3Title">Instant Load, Zero Login</div>
+        <p data-i18n="p3Desc">Open the link and ship in seconds. No accounts, no onboarding funnels, no email verification walls.</p>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <span>TinyTools Studio · Built in public by <a href="https://x.com/orangemsk" target="_blank" rel="noopener">@orangemsk on X</a></span>
+    <span data-i18n-html="footerText">TinyTools Studio · Built in public by <a href="https://x.com/orangemsk" target="_blank" rel="noopener">@orangemsk on X</a></span>
   </footer>
+
+  <script src="i18n.js?v=1"></script>
 </body>
 </html>
