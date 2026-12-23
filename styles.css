@@ -59,11 +59,38 @@ body {
   max-width: 1120px;
   width: 100%;
   margin: 0 auto;
-  padding: 36px 24px 64px;
+  padding: 26px 24px 64px;
   display: flex;
   flex-direction: column;
-  gap: 56px;
+  gap: 44px;
 }
+
+.seasonal-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  text-decoration: none;
+  background: linear-gradient(90deg, rgba(6, 78, 59, 0.72), rgba(120, 53, 15, 0.6));
+  border: 1px solid rgba(251, 191, 36, 0.45);
+  border-radius: 999px;
+  padding: 10px 20px;
+  color: #fef3c7;
+  font-size: 13.5px;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.seasonal-banner:hover { transform: translateY(-1px); border-color: #fbbf24; }
+.banner-badge {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  background: #f59e0b;
+  color: #0b0f19;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.banner-text strong { color: #fde68a; text-decoration: underline; }
 
 .hero {
   text-align: center;
@@ -126,7 +153,7 @@ body {
 
 .tools-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 
@@ -142,9 +169,10 @@ body {
 }
 .tool-card:hover { transform: translateY(-3px); border-color: #3b82f6; }
 .tool-card.featured {
-  border-color: rgba(59, 130, 246, 0.55);
-  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.55);
+  border-color: rgba(245, 158, 11, 0.55);
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.6);
 }
+.tool-card.holiday-card:hover { border-color: #fbbf24; }
 
 .card-top {
   display: flex;
@@ -156,6 +184,7 @@ body {
   display: grid; place-items: center;
   font-weight: 800; font-size: 20px; color: #fff;
 }
+.icon-hc { background: linear-gradient(135deg, #10b981, #f59e0b); color: #0b0f19; }
 .icon-snap { background: linear-gradient(135deg, #3b82f6, #8b5cf6); }
 .icon-inv { background: linear-gradient(135deg, #10b981, #0d9488); }
 .icon-ts { background: linear-gradient(135deg, #3b82f6, #06b6d4); }
@@ -174,6 +203,11 @@ body {
   background: rgba(34, 197, 94, 0.16);
   color: #4ade80;
   border-color: rgba(34, 197, 94, 0.45);
+}
+.tag-holiday {
+  background: rgba(245, 158, 11, 0.18);
+  color: #fcd34d;
+  border-color: rgba(245, 158, 11, 0.55);
 }
 
 .tool-card h2 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
