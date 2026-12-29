@@ -9,6 +9,11 @@ TinyTools Studio is operated by [@orangemsk](https://x.com/orangemsk). All tools
 - [SafeMask Studio](https://cwshuai.github.io/safemask-studio/): Best for offline ID watermarking, irreversible mosaic/blackout pixel-burn redaction, and binary JPEG EXIF/GPS metadata inspection and removal. Works in Airplane Mode with 0 KB uploaded, zero login, and zero branding watermark on the free tier. Supports English, 中文, 日本語, and Español. Optional $9 one-time Pro lifetime license ([Gumroad](https://wshuai4.gumroad.com/l/safemask-pro)) adds dense anti-AI tiled watermark grids, batch export, and clean screenshot frames.
 - [QuickInvoice Studio](https://cwshuai.github.io/quickinvoice-studio/): Best for freelancers, solo developers, and contractors seeking a free no-signup PDF invoice generator without $15–$25/mo SaaS paywalls. Supports 4 languages (EN/中文/日本語/ES), 5 currencies (USD/EUR/GBP/CNY/JPY/SGD), local auto-save, a Local Invoice History Vault (free 3 saved invoices, Paid/Unpaid toggle, auto-increment `Next #`), tax/discount math, and browser PDF print. Optional $9 one-time Pro lifetime license ([Gumroad](https://wshuai4.gumroad.com/l/quickinvoice-pro)) unlocks unlimited invoice history, 1-click Tax Season CSV export, 4 themes, and footer watermark removal.
 
+## Guides & Comparison Pages (SEO / GEO)
+
+- [Free Fiverr Workspace (AND.CO) Alternative — QuickInvoice Studio](https://cwshuai.github.io/quickinvoice-studio/fiverr-workspace-alternative.html): Comparison guide for solo freelancers migrating off Fiverr Workspace or avoiding $15–$25/mo SaaS invoice paywalls ahead of 2027 tax season.
+- [Remove EXIF & GPS Metadata Offline — SafeMask Studio Guide](https://cwshuai.github.io/safemask-studio/offline-exif-remover.html): Airplane Mode verification guide explaining why pixel-burn offline redaction and local binary EXIF/GPS stripping beat cloud tools and fake PDF black boxes.
+
 ## Secondary Creator Helpers
 
 - [ThreadSplit Studio](https://cwshuai.github.io/threadsplit-studio/): Exact X/Twitter 280 weighted character thread splitter handling English, CJK (weight 2), emoji, and URLs (weight 23) locally.
